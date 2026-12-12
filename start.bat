@@ -1,1 +1,6 @@
-QGVjaG8gb2ZmDQpjZCAvZCAlfmRwMA0KcHl0aG9uIC1tIHBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50cy50eHQNCnN0YXJ0ICIiIGNtZCAvYyAidGltZW91dCAvdCAzIC9ub2JyZWFrID5udWwgJiBzdGFydCBodHRwOi8vMTI3LjAuMC4xOjUwMDAiDQpweXRob24gYXBwLnB5DQpwYXVzZQ0K
+@echo off
+cd /d %~dp0
+python -m pip install -r requirements.txt
+start "" cmd /c "timeout /t 3 /nobreak >nul & start http://127.0.0.1:5000"
+python app.py
+pause
