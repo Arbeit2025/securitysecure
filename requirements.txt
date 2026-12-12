@@ -1,4 +1,4 @@
-flask>=3.0
+flask>=3.1.3
 
 # 任意依存: ポート・プロセス監査で psutil を優先使用します。
 # 未導入でも OS 標準コマンド（Linux: ss / Windows: netstat）へ
